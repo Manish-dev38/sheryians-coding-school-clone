@@ -1,0 +1,440 @@
+@font-face{
+    font-family: fontspring;
+    src: url(Fontspring-DEMO-juana-extralightit_toKzXEsfr.ttf);
+}
+
+@font-face{
+    font-family: neuebold;
+    src: url(NeueMachina-Bold_WaMOsLX9Z9.ttf);
+}
+
+@font-face{
+    font-family: neuelight;
+    src: url(NeueMachina-Light_gwWCZxVuQl.ttf);
+}
+
+@font-face{
+    font-family: neueregular;
+    src: url(NeueMachina-Regular_DQCmjH1st.ttf);
+}
+
+@font-face{
+    font-family: remix;
+    src: url(remixicon.woff2);
+}
+
+@font-face{
+    font-family: nowdisplay-light;
+    src: url(HelveticaNowDisplay-Light_M4nzWhve6k_k7HolyzL10.woff2);
+}
+
+@font-face{
+    font-family: nowdisplay-regular;
+    src: url(HelveticaNowDisplay-Regular_5Mzhp8KlA8_CAVTbnsPOM.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background-image: url(./images/download.svg);
+    height: 100vh;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.nav-bar{
+    display: flex;
+    color: white;
+    font-family: nowdisplay-light;
+    margin-top: 25px;
+    margin-left: 90px;
+    gap: 10px;
+    cursor: pointer;
+}
+
+#nav-heading{
+    font-size: 20px;
+    margin-top: 15px;
+
+}
+
+.sher-logo{
+    width: 60px;
+    height: 55px;
+}
+
+.nav-about{
+    display: flex;
+    margin-top: 37px;
+    margin-right: 90px;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+#kodr {
+  display: inline-block; /* Needed for transform animations */
+   animation: shake 0.6s infinite ease-in-out;
+  color: RGB(190, 82, 75);
+}
+
+@keyframes shake {
+  0% { transform: translate(1px, 0); }
+  25% { transform: translate(-4px, 0); }
+  50% { transform: translate(2px, 0); }
+  75% { transform: translate(-4px, 0); }
+  100% { transform: translate(1px, 0); }
+}
+
+
+.nav-about,ul{
+    display: flex;
+    gap: 70px;
+}
+
+.nav-about,ul, li{
+    display: flex;
+    text-decoration: none;
+}
+
+#sign-in{
+    background-color:RGB(36, 207, 166);
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: -10px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+}
+
+.hero-head{
+    display: flex;
+    font-family: neueregular;
+    width: 940px;
+    height: 400px;
+    opacity: 0.9;
+    align-items: center;
+    justify-content: center;
+    color: RGB(233, 233, 233);
+    font-size: 50px;
+    margin-top: 90px;
+    margin-left: 200px;
+    flex-direction: column;
+    line-height: 100px;
+    text-align: center;
+    word-break: break-word;
+    /* background-color: yellowgreen; */
+}
+
+#teach{
+    color: RGB(36, 207, 166);
+}
+
+#check{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: RGB(36, 207, 166);
+    margin-top: 2rem;
+    width: 500px;
+    height: 60px;
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+#check, a{
+    color: black;
+    text-decoration: none;
+    
+}
+
+.hero-side{
+    
+    width: 310px;
+    height: 100px;
+    margin-top: 380px;
+    color: white;
+    opacity: 0.89;
+    /* background-color: tomato; */
+}
+
+
+.hero-foot-main {
+    display: flex;
+    justify-content: center;
+    font-family: neueregular;
+    align-items: center;
+    gap: 8.5rem; /* space between each stat block */
+    flex-wrap: wrap; /* allows wrapping on small screens */
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 7rem;
+    
+}
+
+.stat-item h2 {
+    font-size: 2.5rem;
+    margin: 0;
+    color: white;
+}
+
+.stat-item p {
+    margin: 0.3rem 0 0;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.para{
+    /* background-color: darkturquoise; */
+    display: flex;
+    justify-content: center;
+    font-size: 23px;
+    height: 4rem;
+    color: white;
+    font-family: neuebold;
+    margin-top: 9.5rem;
+}
+
+.video{
+    display: flex;
+    justify-content: center;
+    margin-top: 8rem;
+}
+
+.y-video{
+    width: 1350px;
+    height: 700px;
+    margin-left: 5.5rem;
+    border-radius: 20px;
+}
+
+.explore{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-top: 4rem;
+    /* background-color: brown; */
+}
+
+.explore-btn{
+    
+    width: 350px;
+    height: 58px;
+    text-align: center;
+    background-color: aqua;
+    padding-top: 13px;
+    border-radius: 9px;
+    font-size: 25px;
+    font-family: neuebold;
+}
+
+.explore,a{
+    color: black;
+}
+
+.card{
+    
+    width: 550px;
+    height: 600px;
+    background-color: 	rgb(24,24,24);
+    border-radius: 25px;
+    margin-top: 3rem;
+    margin-left: 3rem;
+}
+
+.img, img{
+    width: 100%;
+      height: auto; /* Maintain aspect ratio */
+      display: block;
+}
+
+.card-head{
+    color: white;
+    font-size: 25px;
+    font-family: neuelight;
+    
+    margin-left: 35px;
+    margin-top: 10px;
+}
+
+.btn-sec{
+    display: flex;
+    font-size: 25px;
+    font-family: neuelight;
+    margin-left: 2rem;
+    margin-top: 20px;
+    gap: 1rem;
+}
+
+.left{
+    width: 10rem;
+    padding-left: 15px;
+    background-color: RGB(136, 39, 39);
+}
+.right{
+    width: 10rem;
+    padding-left: 15px;
+    background-color: RGB(44, 44, 44);
+}
+
+.card-foot{
+    display: block;
+    margin-top: 5rem;
+}
+
+.price{
+    color: white;
+    display: flex;
+    font-size: 25px;
+    width: 480px;
+    height: 45px;
+    /* background-color: aqua; */
+    margin-top: 1.7rem;
+    margin-left: 2.2rem;
+    gap: 20px;
+    align-items: center;
+}
+
+#dis{
+    color: black;
+    font-weight: 400;
+    width: 110px;
+    height: 40px;
+    padding-top: 5px;
+    padding-left: 8px;
+    background-color: RGB(255, 255, 255);
+}
+
+#view{
+    margin-left: 6.2rem;
+    margin-top: 15px;
+    font-size: 22px;
+    width: 450px;
+    height: 55px;
+    border-radius: 10px;
+    background-color: RGB(36, 207, 166);
+}
+
+.company{
+    margin-top: 15rem;
+}
+
+
+.comp-head{
+    width: 55%;
+    /* background-color: blue; */
+    display: flex;
+    margin-left: 30rem;
+    word-break: break-word;
+    font-family: neuebold;
+    font-size: 40px;
+    color: white;
+}
+
+#comp-img{
+    width: 80vw;
+    height: 20vw;
+    margin-left: 9.7rem;
+    margin-top: 4rem;
+}
+
+.line{
+    margin-top: 7rem;
+    margin-left: 12rem; 
+    height: 2px;
+    width: 80%;
+    background-color: white;
+    overflow: hidden;
+}
+
+footer{
+    margin-top: 10rem;
+    font-family: neuelight;
+}
+#footer-logo{
+    width: 60px;
+    height: 90px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 10rem;
+    gap: 3rem;
+}
+
+.first,p{
+    color: white;
+    font-size: 23px;
+}
+.paltforms{
+    font-size: 2.4rem;
+}
+.second{
+    color: white;
+    /* font-size: 25px; */
+    display: flex;
+    flex-direction: column;
+    line-height: 45px;
+}
+.second,a{
+    color: white;
+    font-size: 23px;
+}
+.third{
+    color: white;
+    /* font-size: 25px; */
+    display: flex;
+    flex-direction: column;
+    line-height: 45px;
+}
+.third,a{
+    color: white;
+    font-size: 23px;
+}
+
+.fourth{
+    color: white;
+    /* font-size: 25px; */
+    display: flex;
+    flex-direction: column;
+    line-height: 45px;
+}
+.fourth,a{
+   color: white;
+    font-size: 23px;
+}
+
+.copy-right{
+    color: white;
+    display: flex;
+    margin-left: 46rem;
+    margin-top: 3rem;
+    font-size: 23px;
+    font-family: neuebold;
+    flex-direction: column;
+    
+}
